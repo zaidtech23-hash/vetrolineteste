@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Nunito:wght@300;400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background: #060910;
+    color: #e2e8f0;
+    font-family: "Nunito", system-ui, sans-serif;
+    min-height: 100vh;
+  }
+  body {
+    background-image: radial-gradient(ellipse at 15% 20%, #00c9ff0a 0%, transparent 50%),
+      radial-gradient(ellipse at 85% 80%, #06d6a008 0%, transparent 50%);
+  }
+}
+
+@layer components {
+  .btn-grad {
+    @apply bg-brand-grad text-bg-base font-extrabold rounded-lg px-4 py-2 text-xs shadow-[0_4px_14px_#00c9ff25] hover:opacity-90 transition;
+  }
+  .btn-outline-cyan {
+    @apply bg-transparent text-brand-cyan font-bold rounded-lg px-3 py-1.5 text-[0.7rem] border border-brand-cyan/40 hover:bg-brand-cyan/10 transition;
+  }
+  .panel {
+    @apply bg-bg-panel border border-border-default rounded-xl overflow-hidden;
+  }
+  .panel-head {
+    @apply px-4 py-2.5 border-b border-border-default flex justify-between items-center;
+  }
+  .panel-title {
+    @apply text-xs font-extrabold text-text-primary;
+  }
+  .panel-act {
+    @apply text-[0.62rem] text-brand-cyan cursor-pointer hover:underline;
+  }
+  .panel-body {
+    @apply px-4 py-2;
+  }
+  .input-dark {
+    @apply bg-bg-panel border border-border-default rounded-lg px-3 py-2 text-xs text-text-primary outline-none focus:border-brand-cyan/40 transition w-full;
+  }
+  .label-dark {
+    @apply text-[0.62rem] font-extrabold text-text-muted uppercase tracking-wide;
+  }
+  .tag {
+    @apply text-[0.58rem] font-bold px-1.5 py-0.5 rounded;
+  }
+  .tag-done {
+    @apply bg-brand-green/10 text-brand-green;
+  }
+  .tag-going {
+    @apply bg-brand-yellow/10 text-brand-yellow;
+  }
+  .tag-wait {
+    @apply bg-text-muted/20 text-text-subtle;
+  }
+  .tag-alert {
+    @apply bg-brand-red/10 text-brand-red;
+  }
+  .tag-prod {
+    @apply bg-brand-cyan/10 text-brand-cyan;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #0d1117; }
+::-webkit-scrollbar-thumb { background: #1a2332; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #2a3548; }
